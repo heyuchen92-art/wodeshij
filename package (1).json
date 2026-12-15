@@ -1,0 +1,22 @@
+{
+  "name": "minecraft-survival-multiplayer",
+  "version": "1.0.0",
+  "description": "我的世界：完整生存联机版 (Zero-dependency Node.js server + Three.js client)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "minecraft",
+    "threejs",
+    "websocket",
+    "multiplayer",
+    "survival"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {}
+}
